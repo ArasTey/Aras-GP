@@ -1,0 +1,105 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "engine/cache.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "cache-rs",
+  "exports": [
+    {
+      "name": "response_status",
+      "file": "engine/cache.py",
+      "line": 74,
+      "params": [
+        {
+          "name": "raw_response",
+          "ts_type": "pybytes",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "is_cacheable_status",
+      "file": "engine/cache.py",
+      "line": 92,
+      "params": [
+        {
+          "name": "raw_response",
+          "ts_type": "pybytes",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "strip_uncacheable_headers",
+      "file": "engine/cache.py",
+      "line": 102,
+      "params": [
+        {
+          "name": "raw_response",
+          "ts_type": "pybytes",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "pybytes",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "parse_ttl",
+      "file": "engine/cache.py",
+      "line": 118,
+      "params": [
+        {
+          "name": "raw_response",
+          "ts_type": "pybytes",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "url",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "default_cache_dir",
+      "file": "engine/cache.py",
+      "line": 50,
+      "reason": "reads the environment (`os.environ`): the recording would hold this machine's value"
+    },
+    {
+      "name": "ResponseCache",
+      "file": "engine/cache.py",
+      "line": 164,
+      "reason": "class: async or generator method `get_async`, public attribute `disk_enabled`, public attribute `disk_hits`, public attribute `hits`, public attribute `misses`, public class attribute `parse_ttl`"
+    }
+  ],
+  "messages": true,
+  "end_state": "bindings"
+}

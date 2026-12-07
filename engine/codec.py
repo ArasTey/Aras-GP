@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import gzip
 import logging
+import os
 import zlib
 
 log = logging.getLogger("Codec")
@@ -101,3 +102,11 @@ def decode(body: bytes, encoding: str, depth: int = _MAX_LAYERS) -> bytes:
         return body
 
     return body
+
+
+try:
+    if not os.environ.get("ARAS_NO_RUST"):
+        from decode_rs import decode as _rs_decode  # type: ignore[import-not-found]
+        decode = _rs_decode  # noqa: F811
+except ImportError:
+    pass

@@ -1,0 +1,27 @@
+{
+  "unit": "engine/cache.py",
+  "files": 1,
+  "fingerprint": "2f9f842ea06caa4e",
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": true
+  },
+  "cases": 3213,
+  "cases_hash": "75de7f474fcc0872",
+  "coverage": {
+    "lines": 261,
+    "reached": 89,
+    "files": [
+      {
+        "file": "engine/cache.py",
+        "lines": 261,
+        "reached": 89,
+        "missed": "57-61, 63-65, 169-170, 172-176, 178-182, 184-192, 197-206, 209-211, 214-224, 229, 232, 236-240, 242-251, 253-258, 261-270, 274-277, 286-298, 300, 303-306, 309-313, 316-322, 325-332, 336-354, 358-361, 365-370, 373-382, 398-402"
+      }
+    ]
+  },
+  "generated": 3213,
+  "dropped": 0,
+  "inapplicable": 0
+}

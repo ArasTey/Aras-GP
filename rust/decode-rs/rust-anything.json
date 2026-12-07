@@ -1,0 +1,62 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "engine/codec.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "decode-rs",
+  "exports": [
+    {
+      "name": "decode",
+      "file": "engine/codec.py",
+      "line": 57,
+      "params": [
+        {
+          "name": "body",
+          "ts_type": "pybytes",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "encoding",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "depth",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "_MAX_LAYERS"
+        }
+      ],
+      "returns": "pybytes",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "supported_encodings",
+      "file": "engine/codec.py",
+      "line": 33,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "has_brotli",
+      "file": "engine/codec.py",
+      "line": 43,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "has_zstd",
+      "file": "engine/codec.py",
+      "line": 47,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    }
+  ]
+}
